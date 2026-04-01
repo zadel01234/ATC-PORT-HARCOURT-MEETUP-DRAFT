@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #7345a3;
+  --color-primary-container: #c895fa;
+  --color-on-primary: #fbefff;
+  --color-primary-dim: #673896;
+  
+  --color-secondary: #5c5b5b;
+  --color-secondary-container: #e5e2e1;
+  --color-on-secondary-container: #525151;
+
+  --color-tertiary: #a03648;
+  --color-tertiary-container: #ff909d;
+  
+  --color-background: #f5f6f7;
+  --color-surface: #f5f6f7;
+  --color-surface-container-low: #eff1f2;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e0e3e4;
+  --color-surface-container-highest: #dadddf;
+  
+  --color-on-surface: #2c2f30;
+  --color-on-surface-variant: #595c5d;
+  --color-outline-variant: #abadae;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body;
+  }
+}
+
+.glass-effect {
+  background: rgba(245, 246, 247, 0.7);
+  backdrop-filter: blur(20px);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #7345a3 0%, #c895fa 100%);
+}
+
+.ambient-shadow {
+  box-shadow: 0px 20px 40px rgba(115, 69, 163, 0.08);
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.5rem;
+}
